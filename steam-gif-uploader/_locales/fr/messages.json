@@ -1,0 +1,149 @@
+{
+ "appName": {
+  "message": "Steam GIF Showcase"
+ },
+ "appDesc": {
+  "message": "Envoie des GIF animés jusqu'à 5 Mo dans les vitrines Steam : Workshop, captures, illustrations, vidéo. Par avalanche."
+ },
+ "accIdle": {
+  "message": "Steam se connecte pendant l'envoi. Connecte-toi d'abord à steamcommunity.com dans ce navigateur."
+ },
+ "accReady": {
+  "message": "Steam : $P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "pick": {
+  "message": "Choisis des GIF (5 Mo max chacun) ou dépose-les ici"
+ },
+ "titleLabel": {
+  "message": "Titre"
+ },
+ "titlePh": {
+  "message": "Vide — pas de légende sous l'image"
+ },
+ "upload": {
+  "message": "Envoyer"
+ },
+ "uploading": {
+  "message": "Envoi…"
+ },
+ "publicNote": {
+  "message": "Tout ce que tu envoies est public."
+ },
+ "openShowcases": {
+  "message": "Modifier les vitrines"
+ },
+ "openMine": {
+  "message": "Mes envois"
+ },
+ "madeBy": {
+  "message": "Par"
+ },
+ "mb": {
+  "message": "Mo"
+ },
+ "stReady": {
+  "message": "prêt"
+ },
+ "stCheck": {
+  "message": "vérification"
+ },
+ "stSlot": {
+  "message": "demande d'espace cloud"
+ },
+ "stSend": {
+  "message": "envoi du fichier"
+ },
+ "stCommit": {
+  "message": "confirmation"
+ },
+ "stPublish": {
+  "message": "publication"
+ },
+ "done": {
+  "message": "ouvrir"
+ },
+ "connecting": {
+  "message": "Connexion à Steam…"
+ },
+ "allDone": {
+  "message": "Terminé : $P1$. Ajoute les éléments à une vitrine de ton profil.",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errTooBig": {
+  "message": "plus de 5 Mo ($P1$)",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errNotGif": {
+  "message": "ce n'est pas un GIF"
+ },
+ "errLogin": {
+  "message": "Connexion à Steam impossible. Connecte-toi à steamcommunity.com dans ce navigateur et réessaie."
+ },
+ "errStorage": {
+  "message": "Steam a donné un stockage inconnu ($P1$)",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errPut": {
+  "message": "le cloud Steam a répondu HTTP $P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errSteam": {
+  "message": "Steam : $P1$, code $P2$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   },
+   "p2": {
+    "content": "$2"
+   }
+  }
+ },
+ "modeLabel": {
+  "message": "Vitrine"
+ },
+ "mode_workshop": {
+  "message": "Workshop"
+ },
+ "mode_screenshot": {
+  "message": "Captures d'écran"
+ },
+ "mode_artwork": {
+  "message": "Illustrations"
+ },
+ "mode_video": {
+  "message": "Vidéo"
+ },
+ "hint_workshop": {
+  "message": "Un élément du Workshop de Spacewar. Jusqu'à 5 Mo, en taille réelle."
+ },
+ "hint_screenshot": {
+  "message": "Une capture Spacewar sur toute la largeur de la vitrine (1000×1)."
+ },
+ "hint_artwork": {
+  "message": "Illustration sur toute la largeur de la vitrine (1000×1)."
+ },
+ "hint_video": {
+  "message": "CS2 doit être dans ta bibliothèque Steam. Gratuit, pas besoin de l'installer."
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "appName": {
+  "message": "Steam GIF Showcase"
+ },
+ "appDesc": {
+  "message": "将最大 5 MB 的动图 GIF 上传到 Steam 展柜：创意工坊、截图、艺术作品、视频。作者：avalanche。"
+ },
+ "accIdle": {
+  "message": "上传时会连接 Steam。请先在此浏览器中登录 steamcommunity.com。"
+ },
+ "accReady": {
+  "message": "Steam：$P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "pick": {
+  "message": "选择 GIF（每个最大 5 MB）或拖放到这里"
+ },
+ "titleLabel": {
+  "message": "标题"
+ },
+ "titlePh": {
+  "message": "留空则图片下方不显示文字"
+ },
+ "upload": {
+  "message": "上传"
+ },
+ "uploading": {
+  "message": "正在上传…"
+ },
+ "publicNote": {
+  "message": "上传的内容所有人可见。"
+ },
+ "openShowcases": {
+  "message": "编辑展柜"
+ },
+ "openMine": {
+  "message": "我的上传"
+ },
+ "madeBy": {
+  "message": "作者"
+ },
+ "mb": {
+  "message": "MB"
+ },
+ "stReady": {
+  "message": "就绪"
+ },
+ "stCheck": {
+  "message": "检查中"
+ },
+ "stSlot": {
+  "message": "申请云存储空间"
+ },
+ "stSend": {
+  "message": "发送文件"
+ },
+ "stCommit": {
+  "message": "确认中"
+ },
+ "stPublish": {
+  "message": "发布中"
+ },
+ "done": {
+  "message": "打开"
+ },
+ "connecting": {
+  "message": "正在连接 Steam…"
+ },
+ "allDone": {
+  "message": "完成：$P1$。请在个人资料中把这些物品添加到展柜。",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errTooBig": {
+  "message": "超过 5 MB（$P1$）",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errNotGif": {
+  "message": "不是 GIF"
+ },
+ "errLogin": {
+  "message": "无法连接 Steam。请在此浏览器中登录 steamcommunity.com 后重试。"
+ },
+ "errStorage": {
+  "message": "Steam 返回了未知的存储（$P1$）",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errPut": {
+  "message": "Steam 云返回 HTTP $P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errSteam": {
+  "message": "Steam：$P1$，代码 $P2$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   },
+   "p2": {
+    "content": "$2"
+   }
+  }
+ },
+ "modeLabel": {
+  "message": "展柜"
+ },
+ "mode_workshop": {
+  "message": "创意工坊"
+ },
+ "mode_screenshot": {
+  "message": "截图"
+ },
+ "mode_artwork": {
+  "message": "艺术作品"
+ },
+ "mode_video": {
+  "message": "视频"
+ },
+ "hint_workshop": {
+  "message": "Spacewar 创意工坊物品。最大 5 MB，原尺寸显示。"
+ },
+ "hint_screenshot": {
+  "message": "铺满展柜宽度的 Spacewar 截图（1000×1）。"
+ },
+ "hint_artwork": {
+  "message": "铺满展柜宽度的艺术作品（1000×1）。"
+ },
+ "hint_video": {
+  "message": "需要 Steam 库中有 CS2。免费，无需安装。"
+ }
+}

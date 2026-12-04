@@ -1,0 +1,149 @@
+{
+ "appName": {
+  "message": "Steam GIF Showcase"
+ },
+ "appDesc": {
+  "message": "Uploads animated GIFs up to 5 MB to Steam showcases: Workshop, screenshots, artwork, video. By avalanche."
+ },
+ "accIdle": {
+  "message": "Steam connects when you upload. Sign in to steamcommunity.com in this browser first."
+ },
+ "accReady": {
+  "message": "Steam: $P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "pick": {
+  "message": "Choose GIFs (up to 5 MB each) or drop them here"
+ },
+ "titleLabel": {
+  "message": "Title"
+ },
+ "titlePh": {
+  "message": "Empty — no caption under the image"
+ },
+ "upload": {
+  "message": "Upload"
+ },
+ "uploading": {
+  "message": "Uploading…"
+ },
+ "publicNote": {
+  "message": "Everything you upload is public."
+ },
+ "openShowcases": {
+  "message": "Edit showcases"
+ },
+ "openMine": {
+  "message": "My uploads"
+ },
+ "madeBy": {
+  "message": "Made by"
+ },
+ "mb": {
+  "message": "MB"
+ },
+ "stReady": {
+  "message": "ready"
+ },
+ "stCheck": {
+  "message": "checking"
+ },
+ "stSlot": {
+  "message": "requesting cloud slot"
+ },
+ "stSend": {
+  "message": "sending file"
+ },
+ "stCommit": {
+  "message": "confirming"
+ },
+ "stPublish": {
+  "message": "publishing"
+ },
+ "done": {
+  "message": "open"
+ },
+ "connecting": {
+  "message": "Connecting to Steam…"
+ },
+ "allDone": {
+  "message": "Done: $P1$. Add the items to a showcase on your profile.",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errTooBig": {
+  "message": "larger than 5 MB ($P1$)",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errNotGif": {
+  "message": "not a GIF"
+ },
+ "errLogin": {
+  "message": "Could not connect to Steam. Sign in to steamcommunity.com in this browser and try again."
+ },
+ "errStorage": {
+  "message": "Steam returned an unknown storage host ($P1$)",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errPut": {
+  "message": "Steam cloud answered HTTP $P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errSteam": {
+  "message": "Steam: $P1$, code $P2$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   },
+   "p2": {
+    "content": "$2"
+   }
+  }
+ },
+ "modeLabel": {
+  "message": "Showcase"
+ },
+ "mode_workshop": {
+  "message": "Workshop"
+ },
+ "mode_screenshot": {
+  "message": "Screenshots"
+ },
+ "mode_artwork": {
+  "message": "Artwork"
+ },
+ "mode_video": {
+  "message": "Video"
+ },
+ "hint_workshop": {
+  "message": "A Spacewar Workshop item. Up to 5 MB, full size."
+ },
+ "hint_screenshot": {
+  "message": "A Spacewar screenshot stretched to the full showcase width (1000×1)."
+ },
+ "hint_artwork": {
+  "message": "Artwork stretched to the full showcase width (1000×1)."
+ },
+ "hint_video": {
+  "message": "Requires CS2 in your Steam library. It's free, no need to install it."
+ }
+}

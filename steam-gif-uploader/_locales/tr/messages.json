@@ -1,0 +1,149 @@
+{
+ "appName": {
+  "message": "Steam GIF Showcase"
+ },
+ "appDesc": {
+  "message": "5 MB'a kadar hareketli GIF'leri Steam vitrinlerine yükler: Atölye, ekran görüntüleri, çizimler, video. Yapan: avalanche."
+ },
+ "accIdle": {
+  "message": "Steam yükleme sırasında bağlanır. Önce bu tarayıcıda steamcommunity.com'a giriş yap."
+ },
+ "accReady": {
+  "message": "Steam: $P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "pick": {
+  "message": "GIF seç (her biri en fazla 5 MB) veya buraya sürükle"
+ },
+ "titleLabel": {
+  "message": "Başlık"
+ },
+ "titlePh": {
+  "message": "Boş — görselin altında yazı olmaz"
+ },
+ "upload": {
+  "message": "Yükle"
+ },
+ "uploading": {
+  "message": "Yükleniyor…"
+ },
+ "publicNote": {
+  "message": "Yüklediğin her şey herkese açıktır."
+ },
+ "openShowcases": {
+  "message": "Vitrinleri düzenle"
+ },
+ "openMine": {
+  "message": "Yüklemelerim"
+ },
+ "madeBy": {
+  "message": "Yapan"
+ },
+ "mb": {
+  "message": "MB"
+ },
+ "stReady": {
+  "message": "hazır"
+ },
+ "stCheck": {
+  "message": "kontrol"
+ },
+ "stSlot": {
+  "message": "bulut alanı isteniyor"
+ },
+ "stSend": {
+  "message": "dosya gönderiliyor"
+ },
+ "stCommit": {
+  "message": "onaylanıyor"
+ },
+ "stPublish": {
+  "message": "yayımlanıyor"
+ },
+ "done": {
+  "message": "aç"
+ },
+ "connecting": {
+  "message": "Steam'e bağlanılıyor…"
+ },
+ "allDone": {
+  "message": "Bitti: $P1$. Öğeleri profilindeki bir vitrine ekle.",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errTooBig": {
+  "message": "5 MB'tan büyük ($P1$)",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errNotGif": {
+  "message": "GIF değil"
+ },
+ "errLogin": {
+  "message": "Steam'e bağlanılamadı. Bu tarayıcıda steamcommunity.com'a giriş yapıp tekrar dene."
+ },
+ "errStorage": {
+  "message": "Steam bilinmeyen bir depolama verdi ($P1$)",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errPut": {
+  "message": "Steam bulutu HTTP $P1$ döndürdü",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errSteam": {
+  "message": "Steam: $P1$, kod $P2$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   },
+   "p2": {
+    "content": "$2"
+   }
+  }
+ },
+ "modeLabel": {
+  "message": "Vitrin"
+ },
+ "mode_workshop": {
+  "message": "Atölye"
+ },
+ "mode_screenshot": {
+  "message": "Ekran görüntüleri"
+ },
+ "mode_artwork": {
+  "message": "Çizimler"
+ },
+ "mode_video": {
+  "message": "Video"
+ },
+ "hint_workshop": {
+  "message": "Spacewar Atölye öğesi. En fazla 5 MB, tam boyut."
+ },
+ "hint_screenshot": {
+  "message": "Vitrinin tüm genişliğine yayılan Spacewar ekran görüntüsü (1000×1)."
+ },
+ "hint_artwork": {
+  "message": "Vitrinin tüm genişliğine yayılan çizim (1000×1)."
+ },
+ "hint_video": {
+  "message": "Steam kütüphanende CS2 olmalı. Ücretsiz, kurmana gerek yok."
+ }
+}

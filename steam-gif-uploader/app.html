@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="appName">Steam GIF Showcase</title>
+<link rel="icon" href="icons/16.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <img src="icons/48.png" alt="" width="28" height="28">
+      <div>
+        <h1 data-i18n="appName">Steam GIF Showcase</h1>
+        <p id="account" class="muted" data-i18n="accIdle">Steam: не подключено</p>
+      </div>
+    </div>
+    <select id="lang" class="pill" aria-label="Language"></select>
+  </header>
+
+  <section class="card">
+    <label class="field">
+      <span class="label" data-i18n="modeLabel">Витрина</span>
+      <select id="mode">
+        <option value="workshop" data-i18n="mode_workshop">Мастерская</option>
+        <option value="screenshot" data-i18n="mode_screenshot">Скриншоты</option>
+        <option value="artwork" data-i18n="mode_artwork">Иллюстрации</option>
+        <option value="video" data-i18n="mode_video">Видео</option>
+      </select>
+      <span id="modeHint" class="hint"></span>
+    </label>
+
+    <label class="drop" id="drop">
+      <input type="file" id="files" accept="image/gif,.gif" multiple>
+      <span class="tile" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+      </span>
+      <span data-i18n="pick">Выберите GIF (до 5 МБ каждый) или перетащите сюда</span>
+    </label>
+
+    <ul id="list"></ul>
+
+    <label class="field">
+      <span class="label" data-i18n="titleLabel">Название</span>
+      <input type="text" id="title" maxlength="120" data-i18n-ph="titlePh">
+    </label>
+
+    <button id="upload" disabled data-i18n="upload">Загрузить</button>
+    <p id="status" class="hint" role="status"></p>
+  </section>
+
+  <footer>
+    <span class="hint" data-i18n="publicNote">Всё загруженное видно всем.</span>
+    <nav>
+      <a id="mine" href="https://steamcommunity.com/my/" target="_blank" rel="noopener" data-i18n="openMine">Мои загрузки</a>
+      <a id="showcases" href="https://steamcommunity.com/my/edit/showcases" target="_blank" rel="noopener" data-i18n="openShowcases">Настроить витрины</a>
+    </nav>
+  </footer>
+  <p class="credit"><span data-i18n="madeBy">Автор</span> <a href="https://t.me/avalanchedsgn" target="_blank" rel="noopener">avalanche</a></p>
+</main>
+<script src="steam.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

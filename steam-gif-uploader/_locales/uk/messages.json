@@ -1,0 +1,149 @@
+{
+ "appName": {
+  "message": "Steam GIF Showcase"
+ },
+ "appDesc": {
+  "message": "Завантажує анімовані GIF до 5 МБ у вітрини Steam: майстерня, знімки екрана, ілюстрації, відео. Автор: avalanche."
+ },
+ "accIdle": {
+  "message": "Steam підключиться під час завантаження. Потрібен вхід на steamcommunity.com у цьому браузері."
+ },
+ "accReady": {
+  "message": "Steam: $P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "pick": {
+  "message": "Виберіть GIF (до 5 МБ кожен) або перетягніть їх сюди"
+ },
+ "titleLabel": {
+  "message": "Назва"
+ },
+ "titlePh": {
+  "message": "Порожньо — без підпису під зображенням"
+ },
+ "upload": {
+  "message": "Завантажити"
+ },
+ "uploading": {
+  "message": "Завантаження…"
+ },
+ "publicNote": {
+  "message": "Усе завантажене бачать усі."
+ },
+ "openShowcases": {
+  "message": "Налаштувати вітрини"
+ },
+ "openMine": {
+  "message": "Мої завантаження"
+ },
+ "madeBy": {
+  "message": "Автор"
+ },
+ "mb": {
+  "message": "МБ"
+ },
+ "stReady": {
+  "message": "готово"
+ },
+ "stCheck": {
+  "message": "перевірка"
+ },
+ "stSlot": {
+  "message": "запит місця в хмарі"
+ },
+ "stSend": {
+  "message": "надсилання файлу"
+ },
+ "stCommit": {
+  "message": "підтвердження"
+ },
+ "stPublish": {
+  "message": "публікація"
+ },
+ "done": {
+  "message": "відкрити"
+ },
+ "connecting": {
+  "message": "Підключення до Steam…"
+ },
+ "allDone": {
+  "message": "Готово: $P1$. Додайте елементи у вітрину на сторінці профілю.",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errTooBig": {
+  "message": "більше 5 МБ ($P1$)",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errNotGif": {
+  "message": "це не GIF"
+ },
+ "errLogin": {
+  "message": "Не вдалося підключитися до Steam. Увійдіть на steamcommunity.com у цьому браузері й повторіть."
+ },
+ "errStorage": {
+  "message": "Steam видав невідоме сховище ($P1$)",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errPut": {
+  "message": "хмара Steam відповіла HTTP $P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errSteam": {
+  "message": "Steam: $P1$, код $P2$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   },
+   "p2": {
+    "content": "$2"
+   }
+  }
+ },
+ "modeLabel": {
+  "message": "Вітрина"
+ },
+ "mode_workshop": {
+  "message": "Майстерня"
+ },
+ "mode_screenshot": {
+  "message": "Знімки екрана"
+ },
+ "mode_artwork": {
+  "message": "Ілюстрації"
+ },
+ "mode_video": {
+  "message": "Відео"
+ },
+ "hint_workshop": {
+  "message": "Елемент майстерні Spacewar. До 5 МБ, у повний розмір."
+ },
+ "hint_screenshot": {
+  "message": "Знімок екрана Spacewar, розтягнутий на всю ширину вітрини (1000×1)."
+ },
+ "hint_artwork": {
+  "message": "Ілюстрація, розтягнута на всю ширину вітрини (1000×1)."
+ },
+ "hint_video": {
+  "message": "Потрібна CS2 у бібліотеці Steam. Вона безплатна, встановлювати не треба."
+ }
+}

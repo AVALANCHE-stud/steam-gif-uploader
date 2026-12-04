@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_appName__",
+  "short_name": "GIF Showcase",
+  "description": "__MSG_appDesc__",
+  "version": "1.0.0",
+  "author": "avalanche",
+  "homepage_url": "https://t.me/avalanchedsgn",
+  "default_locale": "ru",
+  "minimum_chrome_version": "109",
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_title": "__MSG_appName__", "default_icon": { "16": "icons/16.png", "48": "icons/48.png" } },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["scripting"],
+  "host_permissions": [
+    "https://steamcommunity.com/chat/*",
+    "https://*.blob.core.windows.net/*",
+    "https://*.amazonaws.com/*",
+    "https://*.storage.googleapis.com/*",
+    "https://*.aliyuncs.com/*"
+  ],
+  "content_security_policy": { "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'" }
+}

@@ -1,0 +1,149 @@
+{
+ "appName": {
+  "message": "Steam GIF Showcase"
+ },
+ "appDesc": {
+  "message": "Envia GIFs animados de até 5 MB para os destaques da Steam: Oficina, capturas, artes, vídeo. Por avalanche."
+ },
+ "accIdle": {
+  "message": "A Steam conecta durante o envio. Entre no steamcommunity.com neste navegador antes."
+ },
+ "accReady": {
+  "message": "Steam: $P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "pick": {
+  "message": "Escolha GIFs (até 5 MB cada) ou solte-os aqui"
+ },
+ "titleLabel": {
+  "message": "Título"
+ },
+ "titlePh": {
+  "message": "Vazio — sem legenda sob a imagem"
+ },
+ "upload": {
+  "message": "Enviar"
+ },
+ "uploading": {
+  "message": "Enviando…"
+ },
+ "publicNote": {
+  "message": "Tudo o que você envia é público."
+ },
+ "openShowcases": {
+  "message": "Editar destaques"
+ },
+ "openMine": {
+  "message": "Meus envios"
+ },
+ "madeBy": {
+  "message": "Feito por"
+ },
+ "mb": {
+  "message": "MB"
+ },
+ "stReady": {
+  "message": "pronto"
+ },
+ "stCheck": {
+  "message": "verificando"
+ },
+ "stSlot": {
+  "message": "pedindo espaço na nuvem"
+ },
+ "stSend": {
+  "message": "enviando arquivo"
+ },
+ "stCommit": {
+  "message": "confirmando"
+ },
+ "stPublish": {
+  "message": "publicando"
+ },
+ "done": {
+  "message": "abrir"
+ },
+ "connecting": {
+  "message": "Conectando à Steam…"
+ },
+ "allDone": {
+  "message": "Pronto: $P1$. Adicione os itens a um destaque no seu perfil.",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errTooBig": {
+  "message": "maior que 5 MB ($P1$)",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errNotGif": {
+  "message": "não é um GIF"
+ },
+ "errLogin": {
+  "message": "Não foi possível conectar à Steam. Entre no steamcommunity.com neste navegador e tente de novo."
+ },
+ "errStorage": {
+  "message": "A Steam devolveu um armazenamento desconhecido ($P1$)",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errPut": {
+  "message": "a nuvem da Steam respondeu HTTP $P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errSteam": {
+  "message": "Steam: $P1$, código $P2$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   },
+   "p2": {
+    "content": "$2"
+   }
+  }
+ },
+ "modeLabel": {
+  "message": "Destaque"
+ },
+ "mode_workshop": {
+  "message": "Oficina"
+ },
+ "mode_screenshot": {
+  "message": "Capturas de tela"
+ },
+ "mode_artwork": {
+  "message": "Artes"
+ },
+ "mode_video": {
+  "message": "Vídeo"
+ },
+ "hint_workshop": {
+  "message": "Um item da Oficina do Spacewar. Até 5 MB, em tamanho total."
+ },
+ "hint_screenshot": {
+  "message": "Uma captura do Spacewar na largura total do destaque (1000×1)."
+ },
+ "hint_artwork": {
+  "message": "Arte na largura total do destaque (1000×1)."
+ },
+ "hint_video": {
+  "message": "Precisa do CS2 na sua biblioteca Steam. É grátis, não precisa instalar."
+ }
+}

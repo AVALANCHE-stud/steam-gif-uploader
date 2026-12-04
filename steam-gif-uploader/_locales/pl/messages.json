@@ -1,0 +1,149 @@
+{
+ "appName": {
+  "message": "Steam GIF Showcase"
+ },
+ "appDesc": {
+  "message": "Wgrywa animowane GIF-y do 5 MB do gablot Steam: warsztat, zrzuty ekranu, grafiki, wideo. Autor: avalanche."
+ },
+ "accIdle": {
+  "message": "Steam połączy się przy wgrywaniu. Najpierw zaloguj się na steamcommunity.com w tej przeglądarce."
+ },
+ "accReady": {
+  "message": "Steam: $P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "pick": {
+  "message": "Wybierz GIF-y (do 5 MB każdy) lub przeciągnij je tutaj"
+ },
+ "titleLabel": {
+  "message": "Tytuł"
+ },
+ "titlePh": {
+  "message": "Puste — bez podpisu pod obrazem"
+ },
+ "upload": {
+  "message": "Wgraj"
+ },
+ "uploading": {
+  "message": "Wgrywanie…"
+ },
+ "publicNote": {
+  "message": "Wszystko, co wgrasz, jest publiczne."
+ },
+ "openShowcases": {
+  "message": "Edytuj gabloty"
+ },
+ "openMine": {
+  "message": "Moje pliki"
+ },
+ "madeBy": {
+  "message": "Autor"
+ },
+ "mb": {
+  "message": "MB"
+ },
+ "stReady": {
+  "message": "gotowy"
+ },
+ "stCheck": {
+  "message": "sprawdzanie"
+ },
+ "stSlot": {
+  "message": "prośba o miejsce w chmurze"
+ },
+ "stSend": {
+  "message": "wysyłanie pliku"
+ },
+ "stCommit": {
+  "message": "potwierdzanie"
+ },
+ "stPublish": {
+  "message": "publikowanie"
+ },
+ "done": {
+  "message": "otwórz"
+ },
+ "connecting": {
+  "message": "Łączenie ze Steam…"
+ },
+ "allDone": {
+  "message": "Gotowe: $P1$. Dodaj elementy do gabloty na swoim profilu.",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errTooBig": {
+  "message": "ponad 5 MB ($P1$)",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errNotGif": {
+  "message": "to nie GIF"
+ },
+ "errLogin": {
+  "message": "Nie udało się połączyć ze Steam. Zaloguj się na steamcommunity.com w tej przeglądarce i spróbuj ponownie."
+ },
+ "errStorage": {
+  "message": "Steam podał nieznany magazyn ($P1$)",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errPut": {
+  "message": "chmura Steam odpowiedziała HTTP $P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "errSteam": {
+  "message": "Steam: $P1$, kod $P2$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   },
+   "p2": {
+    "content": "$2"
+   }
+  }
+ },
+ "modeLabel": {
+  "message": "Gablota"
+ },
+ "mode_workshop": {
+  "message": "Warsztat"
+ },
+ "mode_screenshot": {
+  "message": "Zrzuty ekranu"
+ },
+ "mode_artwork": {
+  "message": "Grafiki"
+ },
+ "mode_video": {
+  "message": "Wideo"
+ },
+ "hint_workshop": {
+  "message": "Element warsztatu Spacewar. Do 5 MB, w pełnym rozmiarze."
+ },
+ "hint_screenshot": {
+  "message": "Zrzut ekranu Spacewar na całą szerokość gabloty (1000×1)."
+ },
+ "hint_artwork": {
+  "message": "Grafika na całą szerokość gabloty (1000×1)."
+ },
+ "hint_video": {
+  "message": "Wymaga CS2 w bibliotece Steam. Jest darmowa, nie trzeba jej instalować."
+ }
+}
