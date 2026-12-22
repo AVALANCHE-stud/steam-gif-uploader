@@ -3,7 +3,7 @@
   "message": "Steam GIF Showcase"
  },
  "appDesc": {
-  "message": "将最大 5 MB 的动图 GIF 上传到 Steam 展柜：创意工坊、截图、艺术作品、视频。作者：avalanche。"
+  "message": "将最大 5 MB 的动图 GIF、PNG 和 JPG 上传到 Steam 展柜：创意工坊、截图、艺术作品、视频。作者：avalanche。"
  },
  "accIdle": {
   "message": "上传时会连接 Steam。请先在此浏览器中登录 steamcommunity.com。"
@@ -17,7 +17,7 @@
   }
  },
  "pick": {
-  "message": "选择 GIF（每个最大 5 MB）或拖放到这里"
+  "message": "选择 GIF、PNG 或 JPG（每个最大 5 MB）或拖放到这里"
  },
  "titleLabel": {
   "message": "标题"
@@ -86,8 +86,11 @@
    }
   }
  },
+ "errTab": {
+  "message": "Steam 聊天标签页已关闭，上传完成前请勿关闭"
+ },
  "errNotGif": {
-  "message": "不是 GIF"
+  "message": "不是 GIF、PNG 或 JPG"
  },
  "errLogin": {
   "message": "无法连接 Steam。请在此浏览器中登录 steamcommunity.com 后重试。"

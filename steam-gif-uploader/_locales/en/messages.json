@@ -3,7 +3,7 @@
   "message": "Steam GIF Showcase"
  },
  "appDesc": {
-  "message": "Uploads animated GIFs up to 5 MB to Steam showcases: Workshop, screenshots, artwork, video. By avalanche."
+  "message": "Uploads animated GIF, PNG and JPG up to 5 MB to Steam showcases: Workshop, screenshots, artwork, video. By avalanche."
  },
  "accIdle": {
   "message": "Steam connects when you upload. Sign in to steamcommunity.com in this browser first."
@@ -17,7 +17,7 @@
   }
  },
  "pick": {
-  "message": "Choose GIFs (up to 5 MB each) or drop them here"
+  "message": "Choose GIF, PNG or JPG files (up to 5 MB each) or drop them here"
  },
  "titleLabel": {
   "message": "Title"
@@ -86,8 +86,11 @@
    }
   }
  },
+ "errTab": {
+  "message": "the Steam chat tab was closed, keep it open until the upload finishes"
+ },
  "errNotGif": {
-  "message": "not a GIF"
+  "message": "not a GIF, PNG or JPG"
  },
  "errLogin": {
   "message": "Could not connect to Steam. Sign in to steamcommunity.com in this browser and try again."

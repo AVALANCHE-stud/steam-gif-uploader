@@ -75,7 +75,7 @@ function addFiles(fileList) {
     li.innerHTML = '<div class="row"><span class="name"></span><span class="state"></span></div><progress max="5" value="0"></progress>';
     const item = { file, li, name: li.querySelector('.name'), state: li.querySelector('.state'), bar: li.querySelector('progress'), error: '' };
     if (file.size > MAX_BYTES) item.errorKey = 'errTooBig';
-    else if (!/\.gif$/i.test(file.name) && file.type !== 'image/gif') item.errorKey = 'errNotGif';
+    else if (!/\.(gif|png|jpe?g)$/i.test(file.name) && !/^image\/(gif|png|jpeg)$/.test(file.type)) item.errorKey = 'errNotGif';
     item.error = item.errorKey ? 'x' : '';
     labelItem(item);
     return item;
@@ -139,17 +139,47 @@ async function waitLogin(tabId) {
   throw new Error(t('errLogin'));
 }
 
-// ---------- подготовка GIF ----------
-function checkGif(bytes) {
-  const sig = String.fromCharCode(...bytes.subarray(0, 6));
-  if (sig !== 'GIF87a' && sig !== 'GIF89a') throw new Error(t('errNotGif'));
+// Вкладку чата закрыли или перезагрузили посреди загрузки.
+const tabLost = (e) => /no tab with id|frame with id|frame was removed|tab was closed|SOCKET_CLOSED|NO_RESULT/i.test(e.message);
+
+// ---------- подготовка картинки ----------
+// Где заканчивается картинка: позиция последнего байта, 0 — конец не найден.
+// Телефоны и редакторы иногда дописывают после конца PNG и JPG свои данные, их отрезаем.
+function imageEnd(b, ext) {
+  if (ext === 'gif') return b[b.length - 1] === 0x3b ? b.length - 1 : 0;
+  if (ext === 'png') { // куски: длина, тип, данные, CRC; последний кусок — IEND
+    const dv = new DataView(b.buffer, b.byteOffset, b.byteLength);
+    for (let p = 8; p + 12 <= b.length; p += 12 + dv.getUint32(p)) {
+      if (dv.getUint32(p + 4) === 0x49454e44) return p + 11;
+    }
+    return 0;
+  }
+  for (let p = 2; p + 4 <= b.length + 2;) { // JPG: идём по маркерам до FF D9
+    if (b[p] !== 0xff) return 0;
+    const m = b[p + 1];
+    if (m === 0xff) { p++; continue; }
+    if (m === 0xd9) return p + 1;
+    p += 2 + (b[p + 2] << 8 | b[p + 3]);
+    if (m === 0xda) while (p < b.length && !(b[p] === 0xff && b[p + 1] !== 0 && !(b[p + 1] >= 0xd0 && b[p + 1] <= 0xd7))) p++;
+  }
+  return 0;
+}
+
+// Формат определяется по содержимому, а не по имени файла. Возвращает байты и расширение.
+function checkImage(bytes) {
+  const starts = (...sig) => sig.every((b, i) => bytes[i] === b);
+  const ext = starts(0x47, 0x49, 0x46, 0x38) && (bytes[4] === 0x37 || bytes[4] === 0x39) && bytes[5] === 0x61 ? 'gif'
+    : starts(0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a) ? 'png'
+    : starts(0xff, 0xd8, 0xff) ? 'jpg' : '';
+  if (!ext) throw new Error(t('errNotGif'));
   if (bytes.length > MAX_BYTES) throw new Error(t('errTooBig', mb(bytes.length)));
-  // Последний байт GIF — терминатор 0x3B. Если он на месте, Steam пережимает картинку
-  // в статичное превью. Замена на 0x21 браузеры игнорируют (анимация остаётся целой),
-  // а Steam отдаёт исходный файл.
-  const out = bytes.slice();
-  if (out[out.length - 1] === 0x3b) out[out.length - 1] = 0x21;
-  return out;
+  // Витрина запрашивает у Steam уменьшенную копию с чёрной подложкой. Если испортить
+  // последний байт картинки, Steam не может её пережать и отдаёт исходный файл, а браузеры
+  // показывают её как обычно: с анимацией у GIF и прозрачностью у PNG.
+  const end = imageEnd(bytes, ext);
+  const out = end ? bytes.slice(0, end + 1) : bytes.slice();
+  if (end) out[end] = 0x21;
+  return { bytes: out, ext };
 }
 
 const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
@@ -166,9 +196,9 @@ function storageUrl(slot) {
 async function uploadOne(tabId, steamid, item, title, target) {
   item.started = true;
   setState(item, t('stCheck'), 0);
-  const bytes = checkGif(new Uint8Array(await item.file.arrayBuffer()));
+  const { bytes, ext } = checkImage(new Uint8Array(await item.file.arrayBuffer()));
   const sha = hex(await crypto.subtle.digest('SHA-1', bytes));
-  const filename = 'gif_' + hex(crypto.getRandomValues(new Uint8Array(8))) + '.gif';
+  const filename = ext + '_' + hex(crypto.getRandomValues(new Uint8Array(8))) + '.' + ext;
   const base = { steamid, sha, filename, target };
 
   setState(item, t('stSlot'), 1);
@@ -193,6 +223,7 @@ async function uploadOne(tabId, steamid, item, title, target) {
   if (commit.eresult !== 1 || !commit.committed) throw new Error(t('errSteam', 'CommitHTTPUpload', commit.eresult));
 
   setState(item, t('stPublish'), 4);
+  item.publishing = true;
   const pub = await inChat(tabId, 'publish', { ...base, title });
   if (pub.eresult !== 1 || !/^\d{5,20}$/.test(pub.id)) throw new Error(t('errSteam', 'Publish', pub.eresult));
 
@@ -227,7 +258,7 @@ $('upload').addEventListener('click', async () => {
   let chat;
   try {
     chat = await openChat();
-    const me = await waitLogin(chat.id);
+    let me = await waitLogin(chat.id);
     $('account').removeAttribute('data-i18n');
     $('account').textContent = t('accReady', me.name || me.steamid);
     $('showcases').href = 'https://steamcommunity.com/profiles/' + me.steamid + '/edit/showcases';
@@ -236,8 +267,19 @@ $('upload').addEventListener('click', async () => {
     let n = 0;
     for (const item of todo) {
       n++;
-      try { await uploadOne(chat.id, me.steamid, item, titleFor(n), target); }
-      catch (e) { item.error = e.message; setState(item, e.message, undefined, 'bad'); }
+      for (let attempt = 1; !item.id && !item.error; attempt++) {
+        try { await uploadOne(chat.id, me.steamid, item, titleFor(n), target); }
+        catch (e) {
+          const lost = tabLost(e);
+          // Один повтор в новой вкладке. Если обрыв случился на публикации, не повторяем:
+          // элемент мог уже появиться, и вышел бы дубль.
+          if (lost && attempt === 1 && !item.publishing) {
+            try { chat = await openChat(); me = await waitLogin(chat.id); continue; } catch (e2) { e = e2; }
+          }
+          item.error = lost && tabLost(e) ? t('errTab') : e.message;
+          setState(item, item.error, undefined, 'bad');
+        }
+      }
     }
     const ok = items.filter((i) => i.id).length;
     $('status').textContent = ok ? t('allDone', ok) : '';

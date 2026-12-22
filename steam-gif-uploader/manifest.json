@@ -3,7 +3,7 @@
   "name": "__MSG_appName__",
   "short_name": "GIF Showcase",
   "description": "__MSG_appDesc__",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "avalanche",
   "homepage_url": "https://t.me/avalanchedsgn",
   "default_locale": "ru",

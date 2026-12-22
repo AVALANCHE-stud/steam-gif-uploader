@@ -3,7 +3,7 @@
   "message": "Steam GIF Showcase"
  },
  "appDesc": {
-  "message": "Wgrywa animowane GIF-y do 5 MB do gablot Steam: warsztat, zrzuty ekranu, grafiki, wideo. Autor: avalanche."
+  "message": "Wgrywa animowane GIF, PNG i JPG do 5 MB do gablot Steam: warsztat, zrzuty ekranu, grafiki, wideo. Autor: avalanche."
  },
  "accIdle": {
   "message": "Steam połączy się przy wgrywaniu. Najpierw zaloguj się na steamcommunity.com w tej przeglądarce."
@@ -17,7 +17,7 @@
   }
  },
  "pick": {
-  "message": "Wybierz GIF-y (do 5 MB każdy) lub przeciągnij je tutaj"
+  "message": "Wybierz pliki GIF, PNG lub JPG (do 5 MB każdy) lub przeciągnij je tutaj"
  },
  "titleLabel": {
   "message": "Tytuł"
@@ -86,8 +86,11 @@
    }
   }
  },
+ "errTab": {
+  "message": "karta czatu Steam została zamknięta, nie zamykaj jej do końca wysyłania"
+ },
  "errNotGif": {
-  "message": "to nie GIF"
+  "message": "to nie GIF, PNG ani JPG"
  },
  "errLogin": {
   "message": "Nie udało się połączyć ze Steam. Zaloguj się na steamcommunity.com w tej przeglądarce i spróbuj ponownie."

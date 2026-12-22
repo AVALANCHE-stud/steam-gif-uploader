@@ -3,7 +3,7 @@
   "message": "Steam GIF Showcase"
  },
  "appDesc": {
-  "message": "Завантажує анімовані GIF до 5 МБ у вітрини Steam: майстерня, знімки екрана, ілюстрації, відео. Автор: avalanche."
+  "message": "Завантажує анімовані GIF, PNG та JPG до 5 МБ у вітрини Steam: майстерня, знімки екрана, ілюстрації, відео. Автор: avalanche."
  },
  "accIdle": {
   "message": "Steam підключиться під час завантаження. Потрібен вхід на steamcommunity.com у цьому браузері."
@@ -17,7 +17,7 @@
   }
  },
  "pick": {
-  "message": "Виберіть GIF (до 5 МБ кожен) або перетягніть їх сюди"
+  "message": "Виберіть GIF, PNG або JPG (до 5 МБ кожен) або перетягніть їх сюди"
  },
  "titleLabel": {
   "message": "Назва"
@@ -86,8 +86,11 @@
    }
   }
  },
+ "errTab": {
+  "message": "вкладка чату Steam закрилася, не закривайте її до кінця завантаження"
+ },
  "errNotGif": {
-  "message": "це не GIF"
+  "message": "це не GIF, PNG або JPG"
  },
  "errLogin": {
   "message": "Не вдалося підключитися до Steam. Увійдіть на steamcommunity.com у цьому браузері й повторіть."

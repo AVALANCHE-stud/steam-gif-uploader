@@ -3,7 +3,7 @@
   "message": "Steam GIF Showcase"
  },
  "appDesc": {
-  "message": "5 MB'a kadar hareketli GIF'leri Steam vitrinlerine yükler: Atölye, ekran görüntüleri, çizimler, video. Yapan: avalanche."
+  "message": "5 MB'a kadar GIF, PNG ve JPG'leri Steam vitrinlerine yükler: Atölye, ekran görüntüleri, çizimler, video. Yapan: avalanche."
  },
  "accIdle": {
   "message": "Steam yükleme sırasında bağlanır. Önce bu tarayıcıda steamcommunity.com'a giriş yap."
@@ -17,7 +17,7 @@
   }
  },
  "pick": {
-  "message": "GIF seç (her biri en fazla 5 MB) veya buraya sürükle"
+  "message": "GIF, PNG veya JPG seç (her biri en fazla 5 MB) veya buraya sürükle"
  },
  "titleLabel": {
   "message": "Başlık"
@@ -86,8 +86,11 @@
    }
   }
  },
+ "errTab": {
+  "message": "Steam sohbet sekmesi kapandı, yükleme bitene kadar açık tut"
+ },
  "errNotGif": {
-  "message": "GIF değil"
+  "message": "GIF, PNG veya JPG değil"
  },
  "errLogin": {
   "message": "Steam'e bağlanılamadı. Bu tarayıcıda steamcommunity.com'a giriş yapıp tekrar dene."
